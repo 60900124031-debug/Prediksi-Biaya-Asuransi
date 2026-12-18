@@ -1,0 +1,33 @@
+{
+    "algorithm": "RandomForestRegressor",
+    "dataset": "Insurance",
+    "total_data": 1338,
+    "training_data": 1070,
+    "testing_data": 268,
+    "features": [
+        "age",
+        "sex",
+        "bmi",
+        "children",
+        "smoker"
+    ],
+    "target": "charges",
+    "MAE": 2466.404131605004,
+    "MSE": 20718836.45867448,
+    "RMSE": 4551.7948612250175,
+    "R2": 0.8665442463871446,
+    "feature_ranges": {
+        "age": {
+            "min": 18.0,
+            "max": 64.0
+        },
+        "bmi": {
+            "min": 15.96,
+            "max": 53.13
+        },
+        "children": {
+            "min": 0.0,
+            "max": 5.0
+        }
+    }
+}
